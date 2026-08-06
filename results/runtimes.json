@@ -1,0 +1,70 @@
+{
+  "CAMPAIGN_TOTAL": {
+    "finished_utc": "2026-08-03T06:34:26Z",
+    "hours": 3.158,
+    "note": "beijing/singapore/synth phases from 2026-08-03; dominicks re-run 2026-08-06 on the d=12 panel",
+    "seconds": 11368.0,
+    "status": "done"
+  },
+  "beijing": {
+    "finished_utc": "2026-08-03T05:32:54Z",
+    "hours": 0.742,
+    "seconds": 2672.0,
+    "status": "ok"
+  },
+  "beijing_combine": {
+    "finished_utc": "2026-08-03T05:32:54Z",
+    "hours": 0.0,
+    "seconds": 0.0,
+    "status": "ok"
+  },
+  "dominicks": {
+    "finished_utc": "2026-08-06",
+    "hours": 0.045,
+    "note": "d=12 basket rerun 2026-08-06 (panel adoption); other phases from the 2026-08-03 campaign",
+    "seconds": 161.0,
+    "status": "ok"
+  },
+  "singapore": {
+    "finished_utc": "2026-08-03T06:34:26Z",
+    "hours": 1.026,
+    "seconds": 3692.0,
+    "status": "ok"
+  },
+  "singapore_combine": {
+    "finished_utc": "2026-08-03T06:34:26Z",
+    "hours": 0.0,
+    "seconds": 0.0,
+    "status": "ok"
+  },
+  "synth_bigtime_dense": {
+    "finished_utc": "2026-08-03T04:46:23Z",
+    "hours": 0.006,
+    "seconds": 23.0,
+    "status": "ok"
+  },
+  "synth_bigtime_sparse": {
+    "finished_utc": "2026-08-03T04:46:37Z",
+    "hours": 0.004,
+    "seconds": 14.0,
+    "status": "ok"
+  },
+  "synth_combine": {
+    "finished_utc": "2026-08-03T04:46:37Z",
+    "hours": 0.0,
+    "seconds": 0.0,
+    "status": "ok"
+  },
+  "synth_dm": {
+    "finished_utc": "2026-08-03T04:46:38Z",
+    "hours": 0.0,
+    "seconds": 1.0,
+    "status": "ok"
+  },
+  "synth_seq": {
+    "finished_utc": "2026-08-03T04:45:48Z",
+    "hours": 1.347,
+    "seconds": 4849.0,
+    "status": "ok"
+  }
+}

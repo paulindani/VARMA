@@ -1,0 +1,13 @@
+station_id,station_name,latitude,longitude,district,description
+0,Aotizhongxin,39.9826,116.3971,Chaoyang,Olympic Center
+1,Changping,40.2175,116.2272,Changping,Changping District
+2,Dingling,40.2922,116.22,Changping,Ming Tombs area
+3,Dongsi,39.9294,116.4174,Dongcheng,Dongsi neighborhood
+4,Guanyuan,39.9294,116.3392,Xicheng,Guanyuan Park area
+5,Gucheng,39.9144,116.1842,Shijingshan,Gucheng area
+6,Huairou,40.3283,116.6283,Huairou,Huairou District
+7,Nongzhanguan,39.9372,116.4611,Chaoyang,Agricultural Exhibition Center
+8,Shunyi,40.1272,116.6553,Shunyi,Shunyi District
+9,Tiantan,39.8822,116.4072,Dongcheng,Temple of Heaven area
+10,Wanliu,39.9872,116.2872,Haidian,Wanliu area
+11,Wanshouxigong,39.8783,116.3522,Haidian,Wanshou West Palace area

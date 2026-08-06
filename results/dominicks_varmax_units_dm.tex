@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Diebold--Mariano test on Dominick's ($n=96$ rolling origins): each cell gives the percentage by which a model's mean per-origin squared-error loss exceeds the per-horizon best (``--'', the column reference), with stars marking the DM significance of best vs.\ that method (HLN-corrected, Newey--West HAC). $^{*}p<0.1$, $^{**}p<0.05$, $^{***}p<0.01$.}
+\label{tab:dominicks_dm}
+\begin{tabular}{lccc}
+\toprule
+Method & $h=1$ & $h=2$ & $h=3$ \\
+\midrule
+VARMAX-JMAP & -- & -- & -- \\
+VARMAX-RLS & $+-12.1\%^{***}$ & $+5.4\%$ & $+6.2\%$ \\
+sparse VARX & $+6.1\%$ & $+14.1\%$ & $+15.7\%$ \\
+comp.\ ARMAX & $+18.8\%^{*}$ & $+20.3\%^{*}$ & $+16.9\%$ \\
+BVARX & $+25.6\%^{*}$ & $+25.4\%^{*}$ & $+27.4\%^{*}$ \\
+VARX & $+29.5\%^{*}$ & $+33.0\%^{*}$ & $+36.5\%^{*}$ \\
+VARMA-RLS & $+48.8\%^{***}$ & $+62.2\%^{***}$ & $+59.9\%^{***}$ \\
+VARMA-JMAP & $+50.8\%^{***}$ & $+62.8\%^{***}$ & $+60.7\%^{***}$ \\
+random walk & $+112.5\%^{***}$ & $+63.2\%^{***}$ & $+59.8\%^{***}$ \\
+train-mean & $+112.5\%^{***}$ & $+63.2\%^{***}$ & $+59.8\%^{***}$ \\
+\bottomrule
+\end{tabular}
+\end{table}

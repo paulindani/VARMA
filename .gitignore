@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.jax_cache/
+scratch/
+logs/
+.venv/
+venv/
+Data/dominicks/w*.zip
+.DS_Store
