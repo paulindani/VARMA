@@ -69,8 +69,9 @@ the worker knobs.
 - `beijing_air_pollutants_2013_2019.csv`, `beijing_air_multistation.csv`: hourly Beijing air
   quality, 12 stations.
 - `singapore_weather_hourly_2000_2025.csv`: hourly Singapore weather station panel.
-- `dominicks/`: `build_panel.py`, which fetches the raw Dominick's category archives (`w*.zip`,
-  auto-downloaded from the Kilts Center when absent) and rebuilds
+- `dominicks/`: `build_panel.py`, which derives the baskets from the shipped 28-category weekly
+  panel (`dominicks_weekly_panel.npz`; no download). With `FROM_RAW=1` it instead fetches the raw
+  Dominick's category archives (`w*.zip`, ~0.9 GB, auto-downloaded from the Kilts Center) and rebuilds
   the full 28-category weekly panel and derives the paper's 12-category basket
   (`dominicks_varmax_basket12.npz`: every food and drink category with under 10% of weeks
   missing; every excluded food or drink category is missing at least 23.6%. The rule is stated
